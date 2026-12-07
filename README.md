@@ -186,8 +186,8 @@ los registros de manera sencilla.
 | 2 | 2 | 2 | 1/08/2020 | 20/10/2024 | 5300 | Vigente |
 
 **Tabla Pago**
-| id_pago (PK) | id_contrato (FK) | numero _pago | fecha_pago | monto | estado_pago |
-| --------- | --------- | -------- | -------- | -------- | ---------- |
-| 1 | 1 | 1 | 10/03/2024 | 3500 | Pagado |
-| 2 | 1 | 2 | 09/06/2022 | 3500 | Pagado |
-| 3 | 2 | 1 | 01/08/2020 | 2200 | Pagado |
+| id_pago (PK) | id_contrato (FK) | fecha_pago | monto | estado_pago |
+| --------- | --------- | -------- | -------- | ---------- |
+| 1 | 1 | 10/03/2024 | 3500 | Pagado |
+| 2 | 1 | 09/06/2022 | 3500 | Pagado |
+| 3 | 2 | 01/08/2020 | 2200 | Pagado |
