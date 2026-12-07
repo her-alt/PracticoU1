@@ -98,23 +98,15 @@ los registros de manera sencilla.
 
 # Normalización y Dependencias Funcionales
 
-| id_casa → direccion |            
-|----------|
-| ciudad | 
-| zona | 
-| habitaciones | 
-| banos | 
-|numero_pisos |
-| garaje | 
-| precio_mensual |
-| estado_casa | 
+| id_casa | id_inquilino | id_contrato |           
+|----------| ------------| ------------|
+| zona | nombre | id_inquilino |
+| habitaciones | apellido | fecha_inicio |
+| banos | telefono | fecha_fin |
+|numero_pisos |  correo | precio_acordado | 
+| precio_mensual | forma_pago | 
+| estado_casa | estado_contrato |
 
-| id_inquilino → ci |
-|------------|
-| nombre | 
-| apellido |
-| telefono |
-| correo |
 
 | id_contrato → id_casa |
 |------------|
@@ -173,11 +165,11 @@ los registros de manera sencilla.
 | 3 | 62145879 | Carlos | Quispe | 7123904 | carlos.w@gmail.com |
 
 **Tabla casa**
-|id_casa(PK) | dirrecion | ciudad | zona | habitaciones | precio_mensual | estado_casa | 
-| -------- | -------- | --------- | ------- | -------- | -------- | --------|
-| 1 | Av Bush | Santa Cruz | Equipetrol | 3 | 3500 | Alquilada |
-| 2 | Calle Libertad | Santa Cruz | Centro | 2 | 2200 | Alquilada |
-| 3 | Radial 26 | Santa Cruz | Norte | 4 | 5300 | Disponible |
+|id_casa(PK) | dirrecion | zona | habitaciones | precio_mensual | estado_casa | 
+| -------- | -------- | ------- | -------- | -------- | --------|
+| 1 | Av Bush | Equipetrol | 3 | 3500 | Alquilada |
+| 2 | Calle Libertad | Centro | 2 | 2200 | Alquilada |
+| 3 | Radial 26 | Norte | 4 | 5300 | Disponible |
 
 **Tabla contrato**
 | id_contrato (PK) | id_inquilino (FK) | fecha_inicio | fecha_fin | precio_acordado | estado_contrato |
