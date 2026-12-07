@@ -157,11 +157,11 @@ los registros de manera sencilla.
 | 2 | 2 | 2 | 01/08/2026 | 01/02/2027 | 2200 |
 
 **Tabla PAGO**
-| id_contrato (PK, FK) | numero_pago (PK) | fecha_pago | monto | estado_pago |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | 1 | 10/05/2026 | 3500 | Pagado |
-| 1 | 2 | 09/06/2026 | 3500 | Pagado |
-| 2 | 1 | 01/08/2026 | 2200 | Pagado |
+| id_pago | id_contrato (PK, FK) | numero_pago (PK) | fecha_pago | monto | estado_pago |
+| --------- | -------- | ------ | ------- | --------- | ------- |
+| 1 | 1 | 1 | 10/05/2026 | 3500 | Pagado |
+| 1 | 3 | 2 | 09/06/2026 | 3500 | Pagado |
+| 2 | 4 | 5 | 01/08/2026 | 2200 | Pagado |
 
 ## Tercera Forma Normal (3NF)
 
