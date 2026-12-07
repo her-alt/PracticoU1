@@ -51,6 +51,14 @@ los registros de manera sencilla.
 
 ---
 
+## 📐 Conceptual Design (UML)
+
+Bellow is the conceptual design generated on **StarUML** which is modeling the requirements took from the interview
+
+![Diagrama de Clases UML - Los Camioncitos](../assets/img/002-logistica-conceptual-design.png)
+
+---
+
 # Entidades y atributos
 
 **CASA**
