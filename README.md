@@ -55,7 +55,7 @@ los registros de manera sencilla.
 
 Bellow is the conceptual design generated on **StarUML** which is modeling the requirements took from the interview
 
-![Diagrama de Clases UML - Los Camioncitos](../assets/img/002-logistica-conceptual-design.png)
+[![Diagrama de Clases UML - Los Camioncitos](../assets/img/002-logistica-conceptual-design.png)](https://img.plantuml.biz/plantuml/png/TLAxRiCm3Dpz5OJ75WcIDMk00aMN_450ItH2m29JILvQzDzhEtubKZJUKUJTaGLqppGO0Xmn8FmMCBvtbWXipwQ7JryB7g9dkO1bJyQmIiByg6026cujsiVkLwmuOj-3mYDJeUWAicJOOGEtRYJhsP645fja1eM8LWVuhoWMPv_otNB3eXbxF7CPZuOJIDHLdX8uKaErIcRuKILwZBdPPgBMezUnVwJuedTDMem4DPahTWNSPPIbQfQNcQ9HRwVqqb1dhQd14rvovcuzd3CscNus9wqZhyE_hFedOfJlkdQfQ4THxQhNA7WuyN9VmcO3vMwxVIkNzHmWCibziyl1l2oksRlxbS_WLBiVQeTO3d3fUdhy1m00)
 
 ---
 
