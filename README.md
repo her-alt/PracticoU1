@@ -98,32 +98,15 @@ los registros de manera sencilla.
 
 # Normalización y Dependencias Funcionales
 
-| id_casa | id_inquilino | id_contrato |           
-|----------| ------------| ------------|
-| zona | nombre | id_inquilino |
-| habitaciones | apellido | fecha_inicio |
-| banos | telefono | fecha_fin |
-|numero_pisos |  correo | precio_acordado | 
-| precio_mensual | forma_pago | 
-| estado_casa | estado_contrato |
+| id_casa | id_inquilino | id_contrato | id_pago |          
+|----------| ------------| ------------ | -----------|
+| zona | nombre | id_inquilino | fecha_inicio | numero_pago | 
+| habitaciones | apellido | fecha_fin | fecha_pago |
+| banos | telefono |  precio_acordado | monto | metodo_pago |
+|numero_pisos |  correo |  forma_pago | estado_pago |
+| precio_mensual | ------ | estado_contrato | -------|
+| estado_casa | -------- | --------- | -------- |
 
-
-| id_contrato → id_casa |
-|------------|
-| id_inquilino | 
-| fecha_inicio | 
-| fecha_fin | 
-| precio_acordado | 
-| forma_pago | 
-| estado_contrato |
-
-| id_pago → id_contrato |
-|-----------|
-| numero_pago | 
-| fecha_pago |
-| monto | 
-| metodo_pago |
-| estado_pago |
 
 ## **Primer Forma Normal (1NF)**
 
